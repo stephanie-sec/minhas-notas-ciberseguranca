@@ -2,64 +2,98 @@
 
 Este repositório reúne meus estudos, anotações e práticas sobre redes de computadores, segurança da informação e cibersegurança.
 
-Estou construindo minha base técnica de forma gradual, buscando compreender os conceitos, relacioná-los com situações reais e registrar minha evolução ao longo dos estudos.
-
-> Este é um repositório de aprendizagem. Os conteúdos refletem meu nível de conhecimento conforme avanço na formação.
+Estou construindo minha formação técnica de maneira gradual, buscando compreender os conceitos, relacioná-los com situações reais e registrar minha evolução por meio de estudos, exercícios e laboratórios práticos.
 
 ## Sobre o repositório
 
-O objetivo deste espaço é documentar minha formação inicial em tecnologia e transformar meu processo de estudo em um registro organizado da minha evolução.
+O objetivo deste espaço é documentar meu desenvolvimento em tecnologia, consolidar conhecimentos e transformar o processo de aprendizagem em um portfólio de estudos e práticas.
 
 Aqui serão reunidos:
 
-- conceitos de redes;
-- fundamentos de segurança da informação;
-- estudos introdutórios de cibersegurança;
-- exercícios e práticas;
-- laboratórios com Cisco Packet Tracer;
-- comparações entre conceitos;
-- aprendizados e revisões.
+- Fundamentos de redes de computadores;
+- Segurança da informação e cibersegurança;
+- Segurança defensiva e ofensiva;
+- Análise de ameaças e vulnerabilidades;
+- Exercícios e laboratórios práticos;
+- Configurações e simulações de redes;
+- Ferramentas e documentação técnica.
+
+## Formação e certificações
+
+### Certificação profissional
+
+- **Cisco Certified Support Technician (CCST) – Cybersecurity** — Cisco | 2026.
+
+### Cursos e capacitações
+
+- Cisco Networking Basics;
+- Introduction to Cybersecurity;
+- Network Devices and Initial Configuration;
+- Endpoint Security;
+- Cyber Threat Management;
+- Network Defense;
+- Cisco — Getting Started with Cisco Packet Tracer.
+
+### Em andamento
+
+- **Ethical Hacker — Cisco Networking Academy:** estudos em segurança ofensiva, avaliação de vulnerabilidades, testes de penetração e ferramentas de segurança.
 
 ## Conteúdos
 
-### Redes
+### Redes de computadores
 
-- Fundamentos de redes de computadores
-- Endereçamento IP
-- DNS
-- DHCP
-- Gateway
-- TCP e UDP
-- Firewall
-- VPN
-- Outros fundamentos de redes conforme avanço nos estudos
+- Fundamentos de redes;
+- Modelos OSI e TCP/IP;
+- Endereçamento IPv4 e IPv6;
+- DNS e DHCP;
+- Gateway e roteamento;
+- Protocolos TCP e UDP;
+- Dispositivos de rede;
+- Firewall e VPN.
 
-### Segurança da Informação
+### Segurança da informação
 
-- Fundamentos de segurança da informação
-- Princípios básicos de segurança
-- Riscos e ameaças
-- Controles de segurança
-- Segurança de redes
+- Princípios fundamentais de segurança;
+- Confidencialidade, integridade e disponibilidade (CIA);
+- Autenticação e controle de acesso;
+- Ameaças, vulnerabilidades e riscos;
+- Segurança de endpoints;
+- Controles de segurança;
+- Segurança de redes.
 
-### Phishing e Engenharia Social
+### Segurança defensiva
 
-- Phishing
-- Engenharia social
-- Identificação de mensagens suspeitas
-- Técnicas de manipulação
-- Boas práticas de prevenção
+- Monitoramento de eventos;
+- Gerenciamento de ameaças;
+- Detecção e análise de incidentes;
+- Firewalls e ACLs;
+- Defesa de redes;
+- Mitigação de ameaças;
+- Resposta a incidentes.
+
+### Segurança ofensiva
+
+- Fundamentos de hacking ético;
+- Planejamento e escopo de testes de penetração;
+- Reconhecimento e coleta de informações;
+- Varredura e avaliação de vulnerabilidades;
+- Engenharia social;
+- Segurança de aplicações;
+- Exploração de vulnerabilidades;
+- Técnicas de pós-exploração;
+- Relatórios de testes de penetração.
 
 ### Laboratórios e práticas
 
-- Cisco Packet Tracer
-- Exercícios de redes
-- Configurações básicas
-- Testes e observações realizadas durante os estudos
+- Cisco Packet Tracer;
+- Simulações de infraestrutura de redes;
+- Configurações de dispositivos;
+- Exercícios de segurança;
+- Laboratórios de avaliação de vulnerabilidades em ambientes autorizados.
 
 ## Como estudo
 
-Utilizo uma adaptação do método Feynman para verificar se realmente compreendi os assuntos estudados.
+Utilizo uma adaptação do método Feynman para verificar minha compreensão dos assuntos estudados.
 
 Sempre que possível, procuro responder:
 
@@ -71,72 +105,69 @@ Sempre que possível, procuro responder:
 6. Como se relaciona com segurança?
 7. Consigo explicar com minhas próprias palavras?
 
-O objetivo é transformar conceitos técnicos em explicações claras e compreensíveis.
+O objetivo é desenvolver compreensão técnica, raciocínio analítico e capacidade de explicar conceitos de maneira clara.
 
-## Evolução
+## Evolução dos estudos
 
-### Já estudado
+### Fundamentos estudados
 
-- Fundamentos de hardware e software
-- Fundamentos de redes
-- Endereçamento IP
-- DNS
-- DHCP
-- Gateway
-- Firewall
-- VPN
-- Fundamentos de segurança da informação
-- Phishing
-- Engenharia social
-- Introdução ao Cisco Packet Tracer
+- Hardware e software;
+- Fundamentos de redes;
+- Endereçamento IP;
+- DNS e DHCP;
+- Gateway;
+- Firewall e VPN;
+- Fundamentos de segurança da informação;
+- Phishing e engenharia social;
+- Introdução ao Cisco Packet Tracer.
+
+### Conhecimentos desenvolvidos
+
+- Segurança de endpoints;
+- Gerenciamento de ameaças cibernéticas;
+- Defesa de redes;
+- Configuração de dispositivos de rede;
+- Fundamentos de monitoramento e resposta a incidentes.
 
 ### Em andamento
 
-- Redes e configuração de dispositivos
-- Fundamentos de cibersegurança
-- Prática com Cisco Packet Tracer
-- Aprofundamento dos conceitos de redes
+- Hacker Ético — Cisco Networking Academy;
+- Segurança ofensiva;
+- Avaliação de vulnerabilidades;
+- Aprofundamento em protocolos e serviços de rede;
+- Práticas com ferramentas de segurança;
+- Laboratórios e documentação técnica.
 
-### Próximos passos
-
-- Consolidar os fundamentos de redes
-- Aprofundar protocolos e serviços de rede
-- Ampliar a prática em laboratórios
-- Estudar fundamentos de defesa e segurança de redes
-- Desenvolver pequenos projetos práticos
-- Continuar documentando minha evolução
-
-## Cursos e trilhas relacionados
-
-- Cisco — Getting Started with Cisco Packet Tracer
-- Cisco Networking Basics
-- Estudos introdutórios em Cibersegurança
-- Cisco Dispositivos de Redes e Configuração Inicial
-- Mulher Digital
-  
 ## Estrutura do repositório
 
 ```text
-redes/
-seguranca-da-informacao/
-phishing/
-laboratorios/
-anotacoes/
+minhas-notas-ciberseguranca/
+│
+├── redes/
+├── seguranca-da-informacao/
+├── seguranca-defensiva/
+├── seguranca-ofensiva/
+├── phishing-e-engenharia-social/
+├── laboratorios/
+├── ferramentas/
+└── anotacoes/
 ```
 
-As pastas e documentos serão ampliados conforme novos conteúdos forem estudados e documentados.
+As pastas e os documentos serão ampliados conforme novos conteúdos forem estudados e documentados.
 
 ## Objetivo do portfólio
 
-Construir, ao longo da minha formação, um portfólio que demonstre minha capacidade de:
+Construir um registro contínuo da minha formação técnica, demonstrando minha capacidade de:
 
-- Compreender conceitos técnicos;
-- Explicar assuntos de forma clara;
-- Aplicar conhecimentos em situações práticas;
-- Documentar processos;
-- Relacionar redes e segurança;
-- Aprender continuamente.
+- Compreender conceitos de redes e segurança;
+- Analisar situações e problemas técnicos;
+- Aplicar conhecimentos em ambientes práticos;
+- Documentar procedimentos e resultados;
+- Relacionar infraestrutura, redes e segurança da informação;
+- Desenvolver raciocínio analítico e autonomia na aprendizagem.
 
 ---
 
-**Status:** 🟡 Em construção
+**Status:** 🟡 Em construção.
+
+**Última atualização:** Dezembro de 2026.
