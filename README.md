@@ -1,173 +1,129 @@
 # Minhas Notas de Cibersegurança
 
-Este repositório reúne meus estudos, anotações e práticas sobre redes de computadores, segurança da informação e cibersegurança.
+Repositório criado para documentar minha jornada de estudos em **Redes de Computadores e Cibersegurança**, reunindo anotações, conceitos, ferramentas, práticas e laboratórios desenvolvidos ao longo da minha formação.
 
-Estou construindo minha formação técnica de maneira gradual, buscando compreender os conceitos, relacioná-los com situações reais e registrar minha evolução por meio de estudos, exercícios e laboratórios práticos.
+O objetivo é consolidar conhecimentos teóricos e aplicá-los em ambientes controlados, construindo gradualmente um portfólio técnico.
 
 ## Sobre o repositório
 
-O objetivo deste espaço é documentar meu desenvolvimento em tecnologia, consolidar conhecimentos e transformar o processo de aprendizagem em um portfólio de estudos e práticas.
+Este espaço reúne conteúdos estudados, atividades práticas e registros da minha evolução em cibersegurança.
 
-Aqui serão reunidos:
-
-- Fundamentos de redes de computadores;
-- Segurança da informação e cibersegurança;
-- Segurança defensiva e ofensiva;
-- Análise de ameaças e vulnerabilidades;
-- Exercícios e laboratórios práticos;
-- Configurações e simulações de redes;
-- Ferramentas e documentação técnica.
+A documentação é organizada para facilitar consultas, revisões e o acompanhamento do desenvolvimento das minhas habilidades técnicas.
 
 ## Formação e certificações
 
-### Certificação profissional
+### Certificação
 
-- **Cisco Certified Support Technician (CCST) – Cybersecurity** — Cisco | 2026.
+- **Cisco Certified Support Technician (CCST) Cybersecurity — Cisco (2026)**
 
-### Cursos e capacitações
+### Cursos concluídos
 
-- Cisco Networking Basics;
-- Introduction to Cybersecurity;
-- Network Devices and Initial Configuration;
-- Endpoint Security;
-- Cyber Threat Management;
-- Network Defense;
-- Cisco — Getting Started with Cisco Packet Tracer.
+- Getting Started with Cisco Packet Tracer
+- Introduction to Cybersecurity
+- Networking Basics
+- Network Devices and Initial Configuration
+- Endpoint Security
+- Cyber Threat Management
+- Network Defense
 
 ### Em andamento
 
-- **Ethical Hacker — Cisco Networking Academy:** estudos em segurança ofensiva, avaliação de vulnerabilidades, testes de penetração e ferramentas de segurança.
+- Ethical Hacker — Cisco Networking Academy
 
-## Conteúdos
+## Projetos e laboratórios práticos
 
-### Redes de computadores
+### Laboratório de Monitoramento de Autenticação SSH e Bloqueio Automatizado
 
-- Fundamentos de redes;
-- Modelos OSI e TCP/IP;
-- Endereçamento IPv4 e IPv6;
-- DNS e DHCP;
-- Gateway e roteamento;
-- Protocolos TCP e UDP;
-- Dispositivos de rede;
-- Firewall e VPN.
+\<badge color="success">Primeira etapa concluída\</badge>
 
-### Segurança da informação
+Laboratório desenvolvido em ambiente virtual controlado, utilizando Ubuntu Server para configurar e testar mecanismos de monitoramento de autenticação SSH e bloqueio automatizado de endereços IP com Fail2ban.
 
-- Princípios fundamentais de segurança;
-- Confidencialidade, integridade e disponibilidade (CIA);
-- Autenticação e controle de acesso;
-- Ameaças, vulnerabilidades e riscos;
-- Segurança de endpoints;
-- Controles de segurança;
-- Segurança de redes.
+**Atividades desenvolvidas:**
 
-### Segurança defensiva
+- Configuração de ambiente Linux no VirtualBox.
+- Instalação e configuração do serviço OpenSSH.
+- Verificação do serviço SSH e da porta de comunicação.
+- Reconhecimento local de portas e serviços com Nmap.
+- Configuração de regras de proteção com Fail2ban.
+- Realização de tentativas controladas de autenticação inválida.
+- Verificação do bloqueio automático e recuperação do acesso.
 
-- Monitoramento de eventos;
-- Gerenciamento de ameaças;
-- Detecção e análise de incidentes;
-- Firewalls e ACLs;
-- Defesa de redes;
-- Mitigação de ameaças;
-- Resposta a incidentes.
+**Conhecimentos aplicados:**
 
-### Segurança ofensiva
+- Linux e administração de serviços.
+- SSH e autenticação remota.
+- Análise de logs.
+- Reconhecimento de portas e serviços.
+- Monitoramento de eventos de segurança.
+- Detecção e resposta automatizada.
 
-- Fundamentos de hacking ético;
-- Planejamento e escopo de testes de penetração;
-- Reconhecimento e coleta de informações;
-- Varredura e avaliação de vulnerabilidades;
-- Engenharia social;
-- Segurança de aplicações;
-- Exploração de vulnerabilidades;
-- Técnicas de pós-exploração;
-- Relatórios de testes de penetração.
+**Documentação completa:**
 
-### Laboratórios e práticas
+- [Visão geral do laboratório](laboratorios/ssh-authentication-monitoring-lab/README.md)
+- [Arquitetura do ambiente](laboratorios/ssh-authentication-monitoring-lab/arquitetura.md)
+- [Implementação](laboratorios/ssh-authentication-monitoring-lab/implementação.md)
+- [Resultados dos testes](laboratorios/ssh-authentication-monitoring-lab/resultado-dos-testes.md)
 
-- Cisco Packet Tracer;
-- Simulações de infraestrutura de redes;
-- Configurações de dispositivos;
-- Exercícios de segurança;
-- Laboratórios de avaliação de vulnerabilidades em ambientes autorizados.
+## Conteúdos estudados
+
+Os materiais são organizados conforme o avanço dos estudos, abrangendo temas como:
+
+- Fundamentos de redes de computadores.
+- Protocolos e serviços de rede.
+- Endereçamento IP e comunicação entre dispositivos.
+- Sistemas operacionais e linha de comando.
+- Fundamentos de cibersegurança.
+- Segurança de endpoints.
+- Ameaças, vulnerabilidades e riscos.
+- Monitoramento e análise de eventos.
+- Segurança defensiva e resposta a incidentes.
+- Conceitos de segurança ofensiva e testes em ambientes controlados.
 
 ## Como estudo
 
-Utilizo uma adaptação do método Feynman para verificar minha compreensão dos assuntos estudados.
+Utilizo uma abordagem baseada na compreensão dos conceitos, revisão ativa e aplicação prática.
 
-Sempre que possível, procuro responder:
+O processo envolve:
 
-1. O que é?
-2. Para que serve?
-3. Como funciona?
-4. Qual seria uma analogia simples?
-5. Onde aparece na prática?
-6. Como se relaciona com segurança?
-7. Consigo explicar com minhas próprias palavras?
-
-O objetivo é desenvolver compreensão técnica, raciocínio analítico e capacidade de explicar conceitos de maneira clara.
+1. Estudo dos fundamentos e conceitos técnicos.
+2. Organização das anotações.
+3. Revisão por perguntas e exercícios.
+4. Experimentação em laboratórios controlados.
+5. Documentação dos procedimentos e resultados.
 
 ## Evolução dos estudos
 
-### Fundamentos estudados
+Este repositório acompanha minha evolução na área de tecnologia e segurança da informação.
 
-- Hardware e software;
-- Fundamentos de redes;
-- Endereçamento IP;
-- DNS e DHCP;
-- Gateway;
-- Firewall e VPN;
-- Fundamentos de segurança da informação;
-- Phishing e engenharia social;
-- Introdução ao Cisco Packet Tracer.
-
-### Conhecimentos desenvolvidos
-
-- Segurança de endpoints;
-- Gerenciamento de ameaças cibernéticas;
-- Defesa de redes;
-- Configuração de dispositivos de rede;
-- Fundamentos de monitoramento e resposta a incidentes.
-
-### Em andamento
-
-- Hacker Ético — Cisco Networking Academy;
-- Segurança ofensiva;
-- Avaliação de vulnerabilidades;
-- Aprofundamento em protocolos e serviços de rede;
-- Práticas com ferramentas de segurança;
-- Laboratórios e documentação técnica.
+Novos conteúdos, laboratórios e projetos serão adicionados conforme o desenvolvimento das habilidades técnicas.
 
 ## Estrutura do repositório
 
 ```text
 minhas-notas-ciberseguranca/
 │
-├── redes/
-├── seguranca-da-informacao/
-├── seguranca-defensiva/
-├── seguranca-ofensiva/
-├── phishing-e-engenharia-social/
+├── 04-analise-de-incidentes/
+│
 ├── laboratorios/
-├── ferramentas/
-└── anotacoes/
+│   └── ssh-authentication-monitoring-lab/
+│       ├── README.md
+│       ├── arquitetura.md
+│       ├── implementação.md
+│       └── resultado-dos-testes.md
+│
+├── redes/
+│
+└── README.md
 ```
-
-As pastas e os documentos serão ampliados conforme novos conteúdos forem estudados e documentados.
 
 ## Objetivo do portfólio
 
-Construir um registro contínuo da minha formação técnica, demonstrando minha capacidade de:
+Construir um portfólio que demonstre minha evolução técnica por meio de estudos documentados, experimentos práticos e projetos relacionados a redes e cibersegurança.
 
-- Compreender conceitos de redes e segurança;
-- Analisar situações e problemas técnicos;
-- Aplicar conhecimentos em ambientes práticos;
-- Documentar procedimentos e resultados;
-- Relacionar infraestrutura, redes e segurança da informação;
-- Desenvolver raciocínio analítico e autonomia na aprendizagem.
+Tenho interesse especial em segurança defensiva, monitoramento, análise de eventos e resposta a incidentes.
 
 ---
 
-**Status:** 🟡 Em construção.
+**Status:** Em desenvolvimento contínuo.
 
 **Última atualização:** Dezembro de 2026.
