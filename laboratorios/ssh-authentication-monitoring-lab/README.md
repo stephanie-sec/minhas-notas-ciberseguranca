@@ -19,7 +19,13 @@ O laboratório permitiu explorar conceitos de administração Linux, serviços d
 - Validar o bloqueio automatizado após tentativas malsucedidas.
 - Executar a liberação manual de um endereço IP bloqueado.
 
-## 3. Ambiente utilizado
+## 3. Documentação do laboratório
+
+- [Arquitetura do ambiente](arquitetura.md)
+- [Implementação e configurações](implementação.md)
+- [Resultados dos testes](resultado-dos-testes.md)
+
+## 4. Ambiente utilizado
 
 | Componente | Configuração |
 |---|---|
@@ -32,7 +38,7 @@ O laboratório permitiu explorar conceitos de administração Linux, serviços d
 | Endereço IP do servidor | 10.0.2.15 |
 | Porta SSH | TCP 22 |
 
-## 4. Ferramentas e tecnologias
+## 5. Ferramentas e tecnologias
 
 **Ubuntu Server:** sistema operacional utilizado para hospedar o laboratório.
 
@@ -44,7 +50,7 @@ O laboratório permitiu explorar conceitos de administração Linux, serviços d
 
 **VirtualBox:** plataforma de virtualização utilizada para manter o ambiente de testes isolado do sistema principal.
 
-## 5. Configuração do Fail2ban
+## 6. Configuração do Fail2ban
 
 Foi criada uma configuração específica para monitorar o serviço SSH.
 
@@ -59,7 +65,7 @@ Parâmetros utilizados:
 
 A configuração determina que três falhas de autenticação dentro de uma janela de dez minutos acionam um bloqueio temporário de dez minutos.
 
-## 6. Reconhecimento com Nmap
+## 7. Reconhecimento com Nmap
 
 Foi realizado inicialmente um reconhecimento local utilizando:
 
@@ -90,11 +96,11 @@ Resultado observado:
 - Protocolo: SSH 2.0
 - Tempo de execução: aproximadamente 0,33 segundo.
 
-## 7. Teste controlado de autenticação
+## 8. Teste controlado de autenticação
 
 Para validar a configuração de proteção, foram realizadas tentativas controladas de autenticação utilizando uma conta de testes separada da conta administrativa do laboratório.
 
-Após três falhas contabilizadas pelo Fail2ban, o mecanismo aplicou automaticamente um bloqueio ao endereço de origem identificado pelo servidor.
+Após três falhas de autenticação contabilizadas pelo Fail2ban, o mecanismo aplicou automaticamente um bloqueio temporário ao endereço de origem 10.0.2.2.
 
 Resultado observado:
 
@@ -107,7 +113,7 @@ Resultado observado:
 
 O teste demonstrou o funcionamento do mecanismo de detecção e contenção de tentativas malsucedidas de autenticação.
 
-## 8. Recuperação do acesso
+## 9. Recuperação do acesso
 
 Após a confirmação do bloqueio, foi realizada a liberação manual do endereço IP por meio do comando:
 
@@ -125,7 +131,7 @@ A consulta posterior ao estado da jail confirmou:
 - Total banned: 1
 - Banned IP list: vazia.
 
-## 9. Análise e limitações do ambiente
+## 10. Análise e limitações do ambiente
 
 O laboratório utilizou a configuração de rede NAT do VirtualBox.
 
@@ -137,7 +143,7 @@ Essa característica limita a distinção entre diferentes clientes no ambiente 
 
 O teste foi realizado exclusivamente em ambiente virtual próprio, com finalidade educacional e defensiva.
 
-## 10. Conhecimentos desenvolvidos
+## 11. Conhecimentos desenvolvidos
 
 Durante a implementação, foram praticados:
 
@@ -152,7 +158,7 @@ Durante a implementação, foram praticados:
 - Detecção e contenção de falhas de autenticação.
 - Recuperação de acesso após bloqueio.
 
-## 11. Próximas etapas
+## 12. Próximas etapas
 
 Com a primeira fase do laboratório concluída, as próximas etapas incluem:
 
@@ -161,7 +167,7 @@ Com a primeira fase do laboratório concluída, as próximas etapas incluem:
 - Estudar ferramentas de monitoramento e centralização de logs.
 - Desenvolver novas práticas de detecção e resposta a eventos de segurança.
 
-## 12. Considerações finais
+## 13. Considerações finais
 
 Este laboratório representa uma etapa prática do meu processo de formação em cibersegurança.
 
