@@ -154,11 +154,12 @@ Durante a implementação, foram praticados:
 
 ## 11. Próximas etapas
 
-- Documentar detalhadamente a implementação.
-- Organizar os resultados dos testes.
+Com a primeira fase do laboratório concluída, as próximas etapas incluem:
+
 - Aprofundar a análise de registros de segurança.
-- Estudar melhorias na arquitetura de rede do laboratório.
-- Explorar outras práticas de monitoramento e segurança defensiva.
+- Explorar melhorias na arquitetura de rede do laboratório.
+- Estudar ferramentas de monitoramento e centralização de logs.
+- Desenvolver novas práticas de detecção e resposta a eventos de segurança.
 
 ## 12. Considerações finais
 
