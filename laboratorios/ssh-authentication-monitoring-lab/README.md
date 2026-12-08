@@ -1,4 +1,4 @@
-# SSH Authentication Monitoring & Automated Blocking Lab
+# Laboratório de Monitoramento de Autenticação SSH e Bloqueio Automatizado
 
 ## 1. Sobre o projeto
 
